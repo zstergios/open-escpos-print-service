@@ -79,3 +79,5 @@ Some things are not implemented yet:
 
 ## Linter
 Please lint with `./gradlew lintKotlin` and format code with `./gradlew formatKotlin` before commiting.
+
+<!-- last maintained: 2026-12-02 -->
